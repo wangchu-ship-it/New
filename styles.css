@@ -24,7 +24,7 @@ body {
 }
 
 .card {
-    background-color: #f2f1ed;
+    background-color: #ced7ff;
     border-radius: 12px;
     padding: 40px 32px;
     width: 320px;
@@ -76,19 +76,19 @@ body {
 
 .download-button {
     width: fit-content;
-    background-color: #e6e5e0;
+    background-color: #484848;
     border: none;
     border-radius: 999px;
     padding: 14px 24px;
     font-size: 16px;
     font-weight: 500;
-    color: #333;
+    color: #ffffff;
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
 
 .download-button:hover {
-    background-color: #D8D6CE;
+    background-color: #070707;
 }
 
 .download-button:active {
